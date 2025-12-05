@@ -1,0 +1,30 @@
+{
+  "name": "sonner.codes-sdk",
+  "private": true,
+  "version": "0.0.0",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "dev": "pnpm -w -r run dev",
+    "build": "pnpm -w -r run build",
+    "test": "pnpm -w -r run test",
+    "lint": "biome check . && biome format .",
+    "type-check": "tsc -p tsconfig.json --noEmit",
+    "release": "changeset version && pnpm -w -r build",
+    "format": "biome format ."
+  },
+  "devDependencies": {
+    "@changesets/cli": "^2.26.0",
+    "biome": "^1.9.0",
+    "tsup": "^6.7.0",
+    "typescript": "^5.5.0",
+    "vitest": "^1.4.0",
+    "commander": "^11.0.0",
+    "dotenv": "^16.0.0",
+    "@types/node": "^20.0.0",
+    "@types/commander": "^11.0.0"
+  }
+}

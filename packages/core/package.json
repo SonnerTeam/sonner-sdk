@@ -1,0 +1,28 @@
+{
+  "name": "@sonner/core",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "dist/index.js",
+      "types": "dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts",
+    "dev": "tsup src/index.ts --watch --format esm --dts",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.79.0",
+    "@solana/spl-token": "^0.3.9",
+    "dotenv": "^16.0.0"
+  },
+  "devDependencies": {
+    "tsup": "^6.7.0",
+    "vitest": "^1.4.0"
+  }
+}
